@@ -1,0 +1,17 @@
+{
+  "name": "Mapa de procesos y MIPER",
+  "short_name": "MIPER",
+  "description": "Mapa de procesos, actividades y tareas con su matriz de identificación de peligros y evaluación de riesgos.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#16181b",
+  "theme_color": "#16181b",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
